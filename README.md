@@ -2,7 +2,7 @@
 
 Landing page for [openinvestorpitch.org](https://openinvestorpitch.org).
 
-A trade association, being formed. Publishes an open standard for sharing deals between investors and will operate a central member hub for deal distribution. Founders benefit secondarily. The site is a landing page and waitlist; no account yet.
+A trade association, being formed, to reduce the friction between companies and investors. It develops standards for deal sharing, facilitates industry discussion, and will operate an opt-in clearing house for members on those agreed standards. The site is a landing page and waitlist; no account yet.
 
 ## Hosting
 
