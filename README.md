@@ -2,7 +2,7 @@
 
 Landing page for [openinvestorpitch.org](https://openinvestorpitch.org).
 
-A nonprofit, still forming. A founder pitches once. Investors and partners use the same format to find the right match, or to pass a company on. Free. No account yet.
+A trade association, being formed. Publishes an open standard for sharing deals between investors and will operate a central member hub for deal distribution. Founders benefit secondarily. The site is a landing page and waitlist; no account yet.
 
 ## Hosting
 
